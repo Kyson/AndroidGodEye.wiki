@@ -11,6 +11,8 @@ AndroidGodEye是一个可以在PC浏览器中实时监控Android数据指标（�
 AndroidGodEye提供了多种监控模块，比如cpu、内存、卡顿、内存泄漏等等，并且提供了Debug阶段的Monitor看板实时展示这
 些数据。而且提供了api供开发者在release阶段进行数据上报。
 
+# Dashboard
+
 ![android_god_eye_dashboard1](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_dashboard1.png)
 
 ![android_god_eye_dashboard2](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_dashboard2.png)
