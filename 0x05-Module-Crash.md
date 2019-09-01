@@ -6,4 +6,6 @@ Crash模块需要安装，安装之后会立即输出上次的崩溃记录
 
 # Dashboard效果
 
-![android_god_eye_dashboard2](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_dashboard2.png)
+![android_god_eye_crash_summary](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_crash_summary.png)
+
+![android_god_eye_crash_detail](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_crash_detail.png)
