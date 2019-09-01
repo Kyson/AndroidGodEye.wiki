@@ -2,7 +2,7 @@
 
 启动模块不需要安装
 
-在App启动之后调用
+在App完全启动之后调用
 
 ```
 Startup startup = GodEye.instance().getModule(GodEye.ModuleName.STARTUP);
