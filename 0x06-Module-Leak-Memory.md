@@ -2,8 +2,8 @@
 
 LeakConfig
 
+```
 public boolean debug;
-        public boolean debugNotification;
-        public LeakRefInfoProvider leakRefInfoProvider;
-
-DefaultLeakRefInfoProvider
+public boolean debugNotification;
+public LeakRefInfoProvider leakRefInfoProvider; // 默认使用DefaultLeakRefInfoProvider
+```
