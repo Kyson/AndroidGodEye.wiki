@@ -2,6 +2,10 @@
 
 Debug Monitor实际上也是一种Consumer，它消费AndroidGodEye SDK产生的数据并通过websocket和http传输到浏览器前端看板
 
+DebugMonitor的流程大致为：GodEyeMonitor.work开启server -> open dashboard开启client -> GodEyeMonitor.shutdown（一般并不需要shutdown）
+
+调用`GodEyeMonitor.work(Context context)`来启动DebugMonitor server
+
 ## API
 
 ![android_god_eye_entrance_godeyemonitor.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyemonitor.png)
