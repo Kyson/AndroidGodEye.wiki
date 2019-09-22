@@ -1,0 +1,5 @@
+Config构建的几种方式
+assets路径
+从stream
+
+可以uninstall
