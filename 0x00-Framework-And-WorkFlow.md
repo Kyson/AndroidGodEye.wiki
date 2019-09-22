@@ -2,7 +2,7 @@
 
 ## Framework Overview
 
-![android_god_eye_framework_2](ART/android_god_eye_framework_2.jpg)
+![android_god_eye_framework_2](https://raw.githubusercontent.com/Kyson/AndroidGodEye/master/ART/android_god_eye_framework_2.jpg)
 
 ## WorkFlow
 
@@ -23,6 +23,6 @@ AndroidGodEye整体工作流程为
 
 AndroidGodEye大部分核心API由`GodEye`单例类提供，`GodEyeHelper`辅助类提供一些额外的帮助方法
 
-![android_god_eye_entrance_godeye]([android_god_eye_entrance_godeye](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeye.png))
+![android_god_eye_entrance_godeye](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeye.png)
 
-![android_god_eye_entrance_godeyehelper]([android_god_eye_entrance_godeye](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyehelper.png))
+![android_god_eye_entrance_godeyehelper](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyehelper.png)
