@@ -1,0 +1,3 @@
+Debug monitor也是一种consumer
+
+应用在release
