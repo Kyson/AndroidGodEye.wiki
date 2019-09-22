@@ -17,3 +17,18 @@ AndroidGodEye整体工作流程为
 // 卸载已经安装的所有模块
 GodEye.instance().uninstall();
 ```
+
+# Release环境使用AndroidGodEye
+
+```java
+        try {
+            GodEye.instance().observeModule(GodEye.ModuleName.HEAP, new Consumer<HeapInfo>() {
+                @Override
+                public void accept(HeapInfo heapInfo) throws Exception {
+                    Log.d("AndroidGodEye",String.valueOf(heapInfo));
+                }
+            });
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
+```
