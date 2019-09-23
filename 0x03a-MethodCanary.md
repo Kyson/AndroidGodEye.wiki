@@ -37,7 +37,9 @@ methodsRecordInfo记录了从开始记录到结束记录的时间和所有线程
 
 ## DebugMonitor Dashboard
 
-dashboard上点击开始，操作app，点击结束，查看方法耗时情况 // TODO KYSON IMPL 
+dashboard上点击开始，操作app，点击结束，查看方法耗时情况
+
+![android_god_eye_method_canary_dashboard](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_method_canary_dashboard.png)
 
 ## 和Android Studio cpu profiler相比的优势
 
