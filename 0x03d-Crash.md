@@ -20,7 +20,7 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withCrashConfig(ne
 
 ## 数据生产与消费
 
-使用如下方式监听启动模块输出的数据：
+使用如下方式监听模块输出的数据：
 
 ```java
 try {

@@ -25,7 +25,7 @@ StartupInfo startupInfo = new StartupInfo(StartupInfo.StartUpType.COLD, homeEndT
 GodEyeHelper.onAppStartEnd(startupInfo);
 ```
 
-使用如下方式监听启动模块输出的数据：
+使用如下方式监听模块输出的数据：
 
 ```java
 try {

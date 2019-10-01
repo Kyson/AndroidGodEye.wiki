@@ -27,7 +27,7 @@ OkHttpClient zygote = new OkHttpClient.Builder().eventListenerFactory(okNetworkC
 
 如果没有使用OkHttp，需要调用`GodEyeHelper.onNetworkEnd(NetworkInfo networkInfo)`自行生产网络数据
 
-使用如下方式监听网络输出数据：
+使用如下方式监听模块输出数据：
 
 ```java
 try {
