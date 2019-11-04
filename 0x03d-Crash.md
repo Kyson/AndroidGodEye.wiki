@@ -1,22 +1,22 @@
 # Crash
 
-> 目前只支持Java崩溃
+> 支持Java和Native崩溃
 
 ## 安装
 
 使用如下配置进行安装
 
 ```java
-GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withCrashConfig(new GodEyeConfig.CrashConfig(new CrashFileProvider())).build());
+GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withCrashConfig(new GodEyeConfig.CrashConfig(false)).build());
 ```
 
 或者
 
 ```xml
-<crash crashProvider="cn.hikyson.godeye.core.internal.modules.crash.CrashFileProvider"/>
+<crash immediate="false"/>
 ```
 
-配置的CrashProvider用于保存和恢复Crash记录，默认使用AndroidGodEye中的CrashFileProvider，可以自定义CrashProvider，实现CrashProvider接口即可
+配置的immediate表示是否需要将Crash立即输出，如果为true，那么一旦发生Crash将会立即输出，如果为false，那么一般情况下会在崩溃之后的下一个安装crash模块之后立刻输出，但是，如果崩溃文件在内部保存的时候发生异常的特殊情况下也会在Crash之后立即输出
 
 ## 数据生产与消费
 
@@ -24,17 +24,14 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withCrashConfig(ne
 
 ```java
 try {
-            GodEye.instance().observeModule(GodEye.ModuleName.CRASH, new Consumer<List<CrashInfo>>() {
-                @Override
-                public void accept(List<CrashInfo> crashInfos) throws Exception {
-                }
-            });
+           GodEye.instance().observeModule(GodEye.ModuleName.CRASH, (List<Map<String, String>> maps) -> {
+                });
         } catch (UninstallException e) {
             e.printStackTrace();
         }
 ```
 
-崩溃数据会在每次崩溃之后的下一次安装之后进行输出，crashInfos为CrashProvider中restoreCrash方法返回的Crash信息列表，默认是CrashFileProvider保存的之前的崩溃记录，按照崩溃时间从最新到最早（最新的崩溃记录在第一个）
+输出时机如上文所述，maps中保存了crash信息的列表，map的每个字段的key值见TombstoneParser类
 
 ## DebugMonitor Dashboard
 
