@@ -33,6 +33,6 @@ There are several ways to open the dashboard:
 
 ## Change Port
 
-调用`GodEyeMonitor.work(Context context)`来启动DebugMonitor的时候端口默认为5390，如果产生冲突的话可以修改，在项目启动GodEyeMonitor的时候调用`GodEyeMonitor.work(Context context, int port)`来指定端口，然后如果你使用Android Studio Plugin来打开dashboard的话需要在项目根目录的`gradle.properties`中添加`ANDROID_GODEYE_MONITOR_PORT=5390`，插件会读取这个配置，如果使用的是windows或者unix脚本方式打开dashboard的话，在命令行询问端口的时候输入修改后的端口即可
+调用`GodEyeMonitor.work(Context context)`方法来启动DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以修改，改为调用`GodEyeMonitor.work(Context context, int port)`方法来指定端口，在插件或者命令行询问端口的时候输入修改后的端口即可
 
-Call `GodEyeMonitor.work(Context context)` to start debug monitor and the default port is 5390. If there is a port conflict, port can be modified. Call `GodEyeMonitor.work(Context context, int port)` to specify the port. Then if you use Android studio plugin to open the dashboard, you need to add `ANDROID_GODEYE_MONITOR_PORT=5390` to your `gradle.properties` in the root directory of the project. The plugin will read this configuration. If you use windows or UNIX script to open the dashboard, enter the modified port when the command line asks for the port.
+When calling the `GodEyeMonitor.work(Context context)` method to start debug monitor, the port defaults to 5390. If there is a port conflict, it can be modified. Instead, call the `GodEyeMonitor.work(Context context, int port)` method to specify the port. Input the modified port when the Android Studio plugin or command line asks for the port.
