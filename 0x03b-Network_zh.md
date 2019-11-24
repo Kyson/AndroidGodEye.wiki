@@ -1,5 +1,13 @@
 # Network
 
+## 额外依赖
+
+如果你使用OkHttp来发送网络请求，可以在项目中添加依赖
+
+```groovy
+implementation project(':android-godeye-toolboxes:android-godeye-okhttp')
+```
+
 ## 安装
 
 使用如下配置进行安装
