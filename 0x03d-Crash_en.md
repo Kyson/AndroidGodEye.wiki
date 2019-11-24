@@ -24,11 +24,11 @@ or
 <crash immediate="false"/>
 ```
 
-'Immediate' indicates whether to output crash immediately. If it is true, the crash will be output immediately in case of crash. If it is false, the crash will be output when crash module be installed next time. However, if the crash file is saved failed, it will be output immediately after crash regardless of 'immediate' configuration.
+`immediate` indicates whether to output crash immediately. If it is true, the crash will be output immediately in case of crash. If it is false, the crash will be output when crash module be installed next time. However, if the crash file is saved failed, it will be output immediately after crash regardless of 'immediate' configuration.
 
 ## Production and consumption of data
 
-use the following methods to observe the output:
+Use the following methods to observe the output:
 
 ```java
 try {

@@ -54,6 +54,3 @@ try {
 ```
 
 除了battery是在电池变化才会回调，其他模块都是每隔intervalMillis间隔进行数据生产并回调
-
-## DebugMonitor Dashboard
-

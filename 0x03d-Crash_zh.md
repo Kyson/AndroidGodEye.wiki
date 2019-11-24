@@ -24,7 +24,7 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withCrashConfig(ne
 <crash immediate="false"/>
 ```
 
-配置的immediate表示是否需要将Crash立即输出，如果为true，那么一旦发生Crash将会立即输出，如果为false，那么一般情况下会在崩溃之后的下一个安装crash模块之后立刻输出，但是，如果崩溃文件在内部保存的时候发生异常的特殊情况下也会在Crash之后立即输出
+配置的`immediate`表示是否需要将Crash立即输出，如果为true，那么一旦发生Crash将会立即输出，如果为false，那么一般情况下会在崩溃之后的下一个安装crash模块之后立刻输出，但是，如果崩溃文件在内部保存的时候发生异常的特殊情况下也会在Crash之后立即输出
 
 ## 数据生产与消费
 
@@ -38,8 +38,6 @@ try {
             e.printStackTrace();
         }
 ```
-
-输出时机如上文所述，maps中保存了crash信息的列表，map的每个字段的key值见TombstoneParser类
 
 ## DebugMonitor Dashboard
 

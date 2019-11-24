@@ -53,7 +53,7 @@ Click the start button to start recording on debug monitor dashboard, and click 
             }
 ```
 
-methodsRecordInfo records every method's cost time on all threads
+`methodsRecordInfo` records every method's cost time on all threads
 
 ## DebugMonitor Dashboard
 

@@ -14,7 +14,7 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withLeakConfig(new
 <leakMemory debug="true" debugNotification="true" leakRefInfoProvider="cn.hikyson.godeye.core.internal.modules.leakdetector.DefaultLeakRefInfoProvider"/>
 ```
 
-配置的leakRefInfoProvider用于提供泄漏的页面信息，默认使用AndroidGodEye中的DefaultLeakRefInfoProvider，可以自定义leakRefInfoProvider，实现LeakRefInfoProvider接口即可，这里提供的信息会带入后续的回调leakMemoryInfo中
+配置的`leakRefInfoProvider`用于提供泄漏的页面信息，默认使用AndroidGodEye中的`DefaultLeakRefInfoProvider`，可以自定义`leakRefInfoProvider`，实现`LeakRefInfoProvider`接口即可，这里提供的信息会带入后续的回调`leakMemoryInfo`中，`debug`表示是否需要在debug环境下使用，如果是true，那么会分析泄漏的所有信息，如果是false，那么只会获取页面是否泄漏，没有详细泄漏信息，而`debugNotification`表示是否需要在泄漏的时候在手机上展示泄漏的通知
 
 ## 数据生产与消费
 
@@ -32,7 +32,7 @@ try {
         }
 ```
 
-leakMemoryInfo会在每次检测到泄漏之后进行输出，但是！需要注意的是，因为泄漏的检测非常耗时，所以会分成多个步骤，leakMemoryInfo.status保存了当前泄露检测的进度，进度的状态如下，只有STATUS_DONE才是检测完全结束了：
+leakMemoryInfo会在检测到泄漏、处理分析泄漏、和分析完成之后进行输出，检测过程分成多个步骤，leakMemoryInfo.status保存了当前泄露检测的进度，进度的状态如下，只有STATUS_DONE才是检测完全结束了：
 
 ```java
 @Retention(RetentionPolicy.SOURCE)

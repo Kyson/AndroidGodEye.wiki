@@ -53,7 +53,7 @@ DebugMonitor Dashboard上点击开始按钮开始记录，点击结束按钮结�
             }
 ```
 
-methodsRecordInfo记录了从开始记录到结束记录的时间和所有线程上执行方法的耗时记录
+`methodsRecordInfo`记录了从开始记录到结束记录的时间和所有线程上执行方法的耗时记录
 
 ## Debug监控面板
 

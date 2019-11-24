@@ -49,7 +49,7 @@ try {
             }
 ```
 
-在每个网络请求结束之后进行输出，networkContentNetworkInfo记录了网络的结果，包含code、message、各个阶段的耗时、payload等等
+在每个网络请求结束之后进行输出，`networkContentNetworkInfo`记录了网络的结果，包含code、message、各个阶段的耗时、payload等等
 
 ## DebugMonitor Dashboard
 

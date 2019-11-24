@@ -35,7 +35,7 @@ OkHttpClient zygote = new OkHttpClient.Builder().eventListenerFactory(okNetworkC
 
 If you send network request by other client, you need to call `GodEyeHelper.onNetworkEnd(NetworkInfo networkInfo)` to produce network data
 
-use the following methods to observe the output:
+Use the following methods to observe the output:
 
 ```java
 try {
@@ -49,7 +49,7 @@ try {
             }
 ```
 
-Callback after the end of each network request. networkContentNetworkInfo records the results of the network, include result code, message, time-consuming of each stage, payload, etc
+Callback after the end of each network request. `networkContentNetworkInfo` records the results of the network, include result code, message, time-consuming of each stage, payload, etc
 
 ## DebugMonitor Dashboard
 

@@ -25,7 +25,7 @@ StartupInfo startupInfo = new StartupInfo(StartupInfo.StartUpType.COLD, homeEndT
 GodEyeHelper.onAppStartEnd(startupInfo);
 ```
 
-use the following methods to observe the output:
+Use the following methods to observe the output:
 
 ```java
 try {
@@ -38,8 +38,6 @@ try {
             e.printStackTrace();
         }
 ```
-
-在启动结束之后进行输出，startupInfo记录了启动的耗时，是否冷热启动等等
 
 Callback after the end of startup, startupinfo records the start-up time, whether it is hot or cold startup, etc.
 
