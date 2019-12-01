@@ -39,7 +39,28 @@ or
 
 ## Production and consumption of data
 
-Click the start button to start recording on debug monitor dashboard, and click the end button to end recording and output the time-consuming of the methods (as follows), and use the following methods to observe the output:
+You can produce data in two ways
+
+1. In the debug monitor dashboard, click the start button to start recording, and click the end button to end recording (in fact, it will call API in the second way)
+2. Call API in `GodEyeHelper` class
+
+```java
+try {
+    // method canary  start recording
+            GodEyeHelper.startMethodCanaryRecording("tag");
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
+
+try {
+    // method canary stop recording
+            GodEyeHelper.stopMethodCanaryRecording("tag");
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
+```
+
+and use the following methods to observe the output:
 
 ```java
  try {

@@ -39,7 +39,28 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withMethodCanaryCo
 
 ## 数据的生产与消费
 
-DebugMonitor Dashboard上点击开始按钮开始记录，点击结束按钮结束记录并输出方法耗时记录（如下文），使用如下方式监听输出内容：
+可以使用如下两种方式生产数据
+
+1. DebugMonitor Dashboard上点击开始按钮开始记录，点击结束按钮结束记录（实际上也是调用了第二种方式的API）
+2. 代码中调用`GodEyeHelper`中的API
+
+```java
+try {
+    // method canary  start recording
+            GodEyeHelper.startMethodCanaryRecording("tag");
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
+
+try {
+    // method canary stop recording
+            GodEyeHelper.stopMethodCanaryRecording("tag");
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
+```
+
+使用如下方式监听输出内容：
 
 ```java
  try {
