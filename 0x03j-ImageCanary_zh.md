@@ -30,7 +30,17 @@ public interface ImageCanaryConfigProvider {
 使用如下方式监听模块输出的数据：
 
 ```java
+try {
+    GodEye.instance().observeModule(GodEye.ModuleName.IMAGE_CANARY, new Consumer<ImageIssue>() {
+                @Override
+                public void accept(ImageIssue imageIssue) throws Exception {
+                }
+            });
+        } catch (UninstallException e) {
+            e.printStackTrace();
+        }
 ```
 
+会在每次视图更新或布局变化之后进行检测，如果有之前没有报出过的图片问题就会回调，imageIssue中记录了有问题的图片和视图信息
 
 ## DebugMonitor Dashboard
