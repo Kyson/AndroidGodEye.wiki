@@ -13,7 +13,7 @@ AndroidGodEye整体工作流程为
 3. Consume消费模块数据(DebugMonitor性能看板也是一种Consumer)
 4. Uninstall卸载模块(一般不需要)
 
-![android_god_eye_flow](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_flow.png)
+![android_god_eye_flow](ART/android_god_eye_flow.png)
 
 大部分模块安装之后就会开始生产数据，但是有些模块需要外部生产数据，一般调用`GodEyeHelper`中的相关方法即可
 
@@ -23,6 +23,6 @@ AndroidGodEye整体工作流程为
 
 AndroidGodEye大部分核心API由`GodEye`单例类提供，`GodEyeHelper`辅助类提供一些额外的帮助方法
 
-![android_god_eye_entrance_godeye](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeye.png)
+![android_god_eye_entrance_godeye](ART/android_god_eye_entrance_godeye.png)
 
-![android_god_eye_entrance_godeyehelper](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyehelper.png)
+![android_god_eye_entrance_godeyehelper](ART/android_god_eye_entrance_godeyehelper.png)

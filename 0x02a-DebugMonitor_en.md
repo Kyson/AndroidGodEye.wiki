@@ -9,7 +9,7 @@ Call `GodEyeMonitor.work(Context context)` to start the debug monitor server
 
 ## API
 
-![android_god_eye_entrance_godeyemonitor.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyemonitor.png)
+![android_god_eye_entrance_godeyemonitor.png](ART/android_god_eye_entrance_godeyemonitor.png)
 
 ## DebugMonitor Dashboard
 

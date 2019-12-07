@@ -80,7 +80,7 @@ and use the following methods to observe the output:
 
 On the dashboard, click start, operate app, then click end to view the time consumption of methods
 
-![android_god_eye_method_canary_dashboard](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_method_canary_dashboard.png)
+![android_god_eye_method_canary_dashboard](ART/android_god_eye_method_canary_dashboard.png)
 
 ## Advantages over Android studio CPU profiler
 

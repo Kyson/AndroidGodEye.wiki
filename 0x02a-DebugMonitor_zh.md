@@ -8,7 +8,7 @@ DebugMonitor的流程大致为：`调用GodEyeMonitor.work()方法(开启server)
 
 ## API
 
-![android_god_eye_entrance_godeyemonitor.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android_god_eye_entrance_godeyemonitor.png)
+![android_god_eye_entrance_godeyemonitor.png](ART/android_god_eye_entrance_godeyemonitor.png)
 
 ## DebugMonitor Dashboard
 
