@@ -82,6 +82,8 @@ On the dashboard, click start, operate app, then click end to view the time cons
 
 ![android_god_eye_method_canary_dashboard](ART/android_god_eye_method_canary_dashboard.png)
 
+![android_god_eye_method_canary](ART/android_god_eye_method_canary.gif)
+
 ## Advantages over Android studio CPU profiler
 
 - MethodCanary only records the time-consuming of the methods you care about (by configuring MethodCanary.js), while Android studio CPU profiler records all the methods include Android framework's

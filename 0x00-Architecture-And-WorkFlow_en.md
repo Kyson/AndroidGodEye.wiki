@@ -1,6 +1,6 @@
-# Framework And WorkFlow
+# Architecture And WorkFlow
 
-## Framework Overview
+## Architecture Overview
 
 ![android_god_eye_framework_2](https://raw.githubusercontent.com/Kyson/AndroidGodEye/master/ART/android_god_eye_framework_2.jpg)
 

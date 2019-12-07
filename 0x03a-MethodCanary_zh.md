@@ -82,6 +82,8 @@ dashboard上点击开始，操作app，点击结束，查看方法耗时情况
 
 ![android_god_eye_method_canary_dashboard](ART/android_god_eye_method_canary_dashboard.png)
 
+![android_god_eye_method_canary](ART/android_god_eye_method_canary.gif)
+
 ## 和Android studio CPU profiler相比的优势
 
 - MethodCanary只会记录你关心的方法耗时（通过配置MethodCanary.js），而Android Studio cpu profiler记录了所有方法
