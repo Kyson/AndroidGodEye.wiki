@@ -44,3 +44,5 @@ try {
 It will be detected after view update or layout change. If there is any previously unreported bitmap issue, it will be callback. `imageIssue` records the bitmap and view information
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_image_canary](ART/android_god_eye_image_canary.gif)

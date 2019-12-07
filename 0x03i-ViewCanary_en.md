@@ -48,3 +48,7 @@ try {
 After clicking inspect button or calling inspectView API, View and layout will be analysed. It will be output after the analysis is completed. The `viewIssueInfo` records all views level informations of the top page and the redraw areas in the page
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_view_canary_static](ART/android_god_eye_view_canary_static.png)
+
+![android_god_eye_view_canary](ART/android_god_eye_view_canary.gif)

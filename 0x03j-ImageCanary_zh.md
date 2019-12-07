@@ -44,3 +44,5 @@ try {
 会在每次视图更新或布局变化之后进行检测，如果有之前没有报出过的图片问题就会回调，imageIssue中记录了有问题的图片和视图信息
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_image_canary](ART/android_god_eye_image_canary.gif)

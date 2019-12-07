@@ -48,3 +48,7 @@ try {
 在点击inspect或调用inspectView之后就会进行view和layout的分析，分析完成之后进行输出，`viewIssueInfo`记录了顶部页面的所有view的层级信息和该页面中重绘的区域
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_view_canary_static](ART/android_god_eye_view_canary_static.png)
+
+![android_god_eye_view_canary](ART/android_god_eye_view_canary.gif)
