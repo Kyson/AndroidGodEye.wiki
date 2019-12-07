@@ -55,4 +55,4 @@ try {
 
 提供了网络是否成功、耗时、请求报文、返回报文和一些其他信息（比如连接的ip等等）
 
-![android_god_eye_network](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_network.gif)
+![android_god_eye_network](ART/android_god_eye_network.gif)

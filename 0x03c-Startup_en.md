@@ -43,4 +43,4 @@ Callback after the end of startup, startupinfo records the start-up time, whethe
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_dashboard2](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_dashboard2.png)
+![android_god_eye_dashboard2](ART/android_god_eye_dashboard2.png)

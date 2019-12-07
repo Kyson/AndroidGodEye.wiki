@@ -35,3 +35,5 @@ try {
 Will be output after `delayMillis` milliseconds when install.
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_appsize](ART/android_god_eye_appsize.png)

@@ -35,3 +35,5 @@ try {
 在安装之后延时`delayMillis`毫秒后进行回调
 
 ## DebugMonitor Dashboard
+
+![android_god_eye_appsize](ART/android_god_eye_appsize.png)

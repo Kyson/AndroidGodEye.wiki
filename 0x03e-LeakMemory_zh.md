@@ -51,4 +51,4 @@ leakMemoryInfo会在检测到泄漏、处理分析泄漏、和分析完成之后
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_leak](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_leak.gif)
+![android_god_eye_leak](ART/android_god_eye_leak.gif)

@@ -55,4 +55,4 @@ Callback after the end of each network request. `networkContentNetworkInfo` reco
 
 Debug Monitor Dashboard provides informations of whether the network is successful, result message, time-consuming and some other informations (such as connected IP, etc.)
 
-![android_god_eye_network](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_network.gif)
+![android_god_eye_network](ART/android_god_eye_network.gif)

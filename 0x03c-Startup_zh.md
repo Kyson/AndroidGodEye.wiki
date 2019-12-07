@@ -43,4 +43,4 @@ try {
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_dashboard2](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_dashboard2.png)
+![android_god_eye_dashboard2](ART/android_god_eye_dashboard2.png)

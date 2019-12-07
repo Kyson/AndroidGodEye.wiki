@@ -51,4 +51,4 @@ Because the analysising consumes CPU and memory very much, so you should set the
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_leak](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_leak.gif)
+![android_god_eye_leak](ART/android_god_eye_leak.gif)

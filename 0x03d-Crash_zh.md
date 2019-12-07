@@ -41,6 +41,6 @@ try {
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_crash_summary](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_crash_summary.png)
+![android_god_eye_crash_summary](ART/android_god_eye_crash_summary.png)
 
-![android_god_eye_crash_detail](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_crash_detail.png)
+![android_god_eye_crash_detail](ART/android_god_eye_crash_detail.png)

@@ -39,4 +39,4 @@ try {
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_block](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_block.gif)
+![android_god_eye_block](ART/android_god_eye_block.gif)

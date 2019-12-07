@@ -38,4 +38,4 @@ try {
 
 ## DebugMonitor Dashboard
 
-![android_god_eye_pageload](https://github.com/Kyson/AndroidGodEye/raw/master/ART/android_god_eye_pageload.gif)
+![android_god_eye_pageload](ART/android_god_eye_pageload.gif)
