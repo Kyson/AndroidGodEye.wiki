@@ -1,33 +1,41 @@
 # AndroidGodEye Wiki
 
-[QuickStart_en](0x00-QuickStart_en)
+## Summary(概览)
 
-[QuickStart_zh](0x00-QuickStart_zh)
+- [Home](home)
+- [QuickStart](0x00-QuickStart_en)
+- [快速开始](0x00-QuickStart_zh)
+- [Architecture-And-WorkFlow](0x01-Architecture-And-WorkFlow_en)
+- [架构和流程](0x01-Architecture-And-WorkFlow_zh)
 
-[Architecture-And-WorkFlow_en](0x01-Architecture-And-WorkFlow_en)
+## Consumers(数据消费者)
 
-[Architecture-And-WorkFlow_zh](0x01-Architecture-And-WorkFlow_zh)
+- [DebugMonitor](0x02a-DebugMonitor_en)
+- [Debug看板](0x02a-DebugMonitor_zh)
+- [Apply-AndroidGodEye-for-Release](0x02b-Apply-AndroidGodEye-for-Release_en)
+- [在生产包中使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
 
-## Consumers
+## Modules Detail(模块详情)
 
-[DebugMonitor_en](0x02a-DebugMonitor_en)
-
-[DebugMonitor_zh](0x02a-DebugMonitor_zh)
-
-[Apply-AndroidGodEye-for-Release_en](0x02b-Apply-AndroidGodEye-for-Release_en)
-
-[Apply-AndroidGodEye-for-Release_zh](0x02b-Apply-AndroidGodEye-for-Release_zh)
-
-## Modules Detail
-
-[MethodCanary_en](0x03a-MethodCanary_en)
-
-[MethodCanary_zh](0x03a-MethodCanary_zh)
-
-[Network_en](0x03b-Network_en)
-
-[Network_zh](0x03b-Network_zh)
-
-[Startup_en](0x03c-Startup_en)
-
-[Startup_zh](0x03c-Startup_zh)
+- [MethodCanary](0x03a-MethodCanary_en)
+- [方法耗时监控](0x03a-MethodCanary_zh)
+- [Network](0x03b-Network_en)
+- [网络监控](0x03b-Network_zh)
+- [Startup](0x03c-Startup_en)
+- [启动模块](0x03c-Startup_zh)
+- [Crash](0x03d-Crash_en)
+- [崩溃采集](0x03d-Crash_zh)
+- [LeakMemory](0x03e-LeakMemory_en)
+- [内存泄漏](0x03e-LeakMemory_zh)
+- [Pageload](0x03f-Pageload_en)
+- [页面加载和生命周期](0x03f-Pageload_zh)
+- [SM(Block)](0x03g-SM(Block)_en)
+- [卡顿监控](0x03g-SM(Block)_zh)
+- [AppSize](0x03h-AppSize_en)
+- [App代码和磁盘占用](0x03h-AppSize_zh)
+- [ViewCanary](0x03i-ViewCanary_en)
+- [视图复杂度和重绘检查](0x03i-ViewCanary_zh)
+- [ImageCanary](0x03j-ImageCanary_en)
+- [图片不合理内存检查](0x03j-ImageCanary_zh)
+- [Other modules](0x03z-Other-modules_en)
+- [其他模块](0x03z-Other-modules_zh)
