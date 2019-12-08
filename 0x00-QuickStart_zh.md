@@ -68,7 +68,7 @@ function isInclude(classInfo,methodInfo){
 }
 ```
 
-[如何配置MethodCanary.js](0x03a-MethodCanary_zh.md)
+[如何配置MethodCanary.js](0x03a-MethodCanary_zh)
 
 ## STEP2 初始化并安装所需模块
 
@@ -125,7 +125,7 @@ GodEyeMonitor.shutDown()
 
 usb连上你的手机，接下来可以开始运行你的项目了！
 
-[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh.md)
+[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
 
 ## STEP4 安装IDE插件
 
@@ -133,8 +133,8 @@ usb连上你的手机，接下来可以开始运行你的项目了！
 
 ![https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png)
 
-[不安装插件，也可以使用脚本方式打开](0x02a-DebugMonitor_zh.md)
+[不安装插件，也可以使用脚本方式打开](0x02a-DebugMonitor_zh)
 
-[端口冲突修改端口](0x02a-DebugMonitor_zh.md)
+[端口冲突修改端口](0x02a-DebugMonitor_zh)
 
 完成，你现在可以在Debug看板中看到你的App的性能了

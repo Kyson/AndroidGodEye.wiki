@@ -23,3 +23,19 @@ There are several ways to open the dashboard:
 ## Change Port
 
 When calling the `GodEyeMonitor.work(Context context)` method to start debug monitor, the port defaults to 5390. If there is a port conflict, it can be modified. Instead, call the `GodEyeMonitor.work(Context context, int port)` method to specify the port. Input the modified port when the Android Studio plugin or command line asks for the port.
+
+## Preview
+
+![android_god_eye_dashboard1](ART/android_god_eye_dashboard1.png)
+
+![android_god_eye_dashboard2](ART/android_god_eye_dashboard2.png)
+
+![android_god_eye_dashboard3](ART/android_god_eye_dashboard3.png)
+
+![android_god_eye_dashboard4](ART/android_god_eye_dashboard4.png)
+
+![android_god_eye_dashboard5](ART/android_god_eye_dashboard5.png)
+
+![android_god_eye_dashboard6](ART/android_god_eye_dashboard6.png)
+
+![android_god_eye_dashboard7](ART/android_god_eye_dashboard7.png)

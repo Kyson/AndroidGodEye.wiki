@@ -22,3 +22,19 @@ DebugMonitor的流程大致为：`调用GodEyeMonitor.work()方法(开启server)
 ## Change Port
 
 调用`GodEyeMonitor.work(Context context)`方法来启动DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以修改，改为调用`GodEyeMonitor.work(Context context, int port)`方法来指定端口，在插件或者命令行询问端口的时候输入修改后的端口即可
+
+## 预览
+
+![android_god_eye_dashboard1](ART/android_god_eye_dashboard1.png)
+
+![android_god_eye_dashboard2](ART/android_god_eye_dashboard2.png)
+
+![android_god_eye_dashboard3](ART/android_god_eye_dashboard3.png)
+
+![android_god_eye_dashboard4](ART/android_god_eye_dashboard4.png)
+
+![android_god_eye_dashboard5](ART/android_god_eye_dashboard5.png)
+
+![android_god_eye_dashboard6](ART/android_god_eye_dashboard6.png)
+
+![android_god_eye_dashboard7](ART/android_god_eye_dashboard7.png)

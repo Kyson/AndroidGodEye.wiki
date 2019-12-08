@@ -68,7 +68,7 @@ function isInclude(classInfo,methodInfo){
 }
 ```
 
-[How to config MethodCanary.js](0x03a-MethodCanary_en.md)
+[How to config MethodCanary.js](0x03a-MethodCanary_en)
 
 ## Step2 Initialize And Install Modules
 
@@ -120,7 +120,7 @@ GodEyeMonitor.work(context)
 GodEyeMonitor.shutDown()
 ```
 
-[Apply AndroidGodEye for Release](0x02b-Apply-AndroidGodEye-for-Release_en.md)
+[Apply AndroidGodEye for Release](0x02b-Apply-AndroidGodEye-for-Release_en)
 
 ## Install IDE Plugin
 
@@ -128,8 +128,8 @@ Install Android Studio plug-in(Search AndroidGodEye in Android Studio plugin set
 
 ![https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png)
 
-[You can open it by sh/bat script without installing the plug-in](0x02a-DebugMonitor_en.md)
+[You can open it by sh/bat script without installing the plug-in](0x02a-DebugMonitor_en)
 
-[Modify port when port conflict](0x02a-DebugMonitor_en.md)
+[Modify port when port conflict](0x02a-DebugMonitor_en)
 
 Now enjoy it!
