@@ -32,10 +32,6 @@ try {
         }
 ```
 
-回调会在Activity或者Fragment的任意生命周期或者页面的加载、绘制等等节点回调
-
-由于AndroidGodEye无法自动识别页面完全加载，所以页面完全加载的时机由调用方调用`GodEyeHelper.onPageLoaded(Activity.this);`来告诉AndroidGodEye这个页面加载完成，其他的生命周期和页面的绘制时间由AndroidGodEye自动识别并生产数据
-
 The callback will be called in any lifecycle of activity or fragment include fully loaded and draw end.
 
 Because AndroidGodEye can't automatically recognize that the page is fully loaded, so you must call `GodEyeHelper.onPageLoaded(Activity.this);` to tell AndroidGodEye that the page is loaded, other lifecycle events and page draw event are automatically recognized and produced by AndroidGodEye.
