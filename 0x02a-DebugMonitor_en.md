@@ -18,6 +18,7 @@ There are several ways to open the dashboard:
 1. (Recommend) Android Studio Plugin: Search `AndroidGodEye` in the plugin management of Android Studio, or download [android-godeye-idea-plugin.jar](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/android-godeye-idea-plugin.jar) for local installation
 2. Windows bash script: [AndroidGodEye_plugin.bat](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/AndroidGodEye_plugin.bat)
 3. UNIX shell script: [AndroidGodEye_plugin.sh](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/AndroidGodEye_plugin.sh)
+4. Connect mobile phones and computers with USB, run `adb forward tcp:5390 tcp:5390`, then open `http://localhost:port/index.html`(**Note that /index.html is necessary!!!**) on PC. If you don't have a USB, you can also open `http://mobile ip:port/index.html` directly, ensure that mobile phones and PC are in the same LAN segment of course.
 
 ## Change Port
 

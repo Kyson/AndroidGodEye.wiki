@@ -17,6 +17,7 @@ DebugMonitor的流程大致为：`调用GodEyeMonitor.work()方法(开启server)
 1. （推荐）Android Studio Plugin: 在Android Studio的插件管理中搜索`AndroidGodEye`安装即可，或者下载[android-godeye-idea-plugin.jar](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/android-godeye-idea-plugin.jar)进行本地安装
 2. windows使用bash脚本: [AndroidGodEye_plugin.bat](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/AndroidGodEye_plugin.bat)
 3. unix使用sh脚本: [AndroidGodEye_plugin.sh](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-idea-plugin/AndroidGodEye_plugin.sh)
+4. 手机和电脑用USB连接，并执行`adb forward tcp:5390 tcp:5390`，然后在pc浏览器中访问`http://localhost:5390/index.html`(**注意：/index.html 是必须加上的**)就可以看到开发者面板了。如果没有USB线，也可以直接访问`http://手机ip+端口+/index.html`，当然，必须确保手机和pc在同一局域网网段
 
 ## Change Port
 

@@ -2,7 +2,7 @@
 
 ## 框架概览
 
-![android_god_eye_framework_2](https://raw.githubusercontent.com/Kyson/AndroidGodEye/master/ART/android_god_eye_framework_2.jpg)
+![android_god_eye_framework_2](ART/android_god_eye_framework_2.jpg)
 
 ## 流程
 
