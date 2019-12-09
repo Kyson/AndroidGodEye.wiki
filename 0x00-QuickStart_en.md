@@ -2,7 +2,7 @@
 
 ## Step1 Dependencies
 
-在需要的Module的`build.gradle`中添加
+`build.gradle` of Module project
 
 ```groovy
 dependencies {
