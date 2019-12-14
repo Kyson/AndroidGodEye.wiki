@@ -126,7 +126,7 @@ GodEyeMonitor.shutDown()
 
 Install Android Studio plug-in(Search AndroidGodEye in Android Studio plugin setting),Then you can find AndroidGodEye in main toolbar,click it and it will open dashboard in browser.
 
-![ART/android-godeye-plugin-position.png](ART/android-godeye-plugin-position.png)
+![android-godeye-plugin-position](ART/android-godeye-plugin-position.png)
 
 [You can open it by sh/bat script without installing the plug-in](0x02a-DebugMonitor_en)
 
