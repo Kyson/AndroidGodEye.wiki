@@ -131,7 +131,7 @@ usb连上你的手机，接下来可以开始运行你的项目了！
 
 在AndroidStudio中安装AndroidGodEye插件，在AndroidStudio plugin中直接搜索AndroidGodEye即可，安装完之后会在工具栏中出现AndroidGodEye的icon，点击即可在浏览器中打开性能监控面板。
 
-![https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png](https://github.com/Kyson/AndroidGodEye/blob/master/ART/android-godeye-plugin-position.png)
+![android_god_eye_plugin.png](ART/android_god_eye_plugin.png)
 
 [不安装插件，也可以使用脚本方式打开](0x02a-DebugMonitor_zh)
 
