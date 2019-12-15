@@ -1,7 +1,5 @@
 # 快速开始
 
-[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
-
 ## STEP1 依赖引入
 
 在需要的Module的`build.gradle`中添加
