@@ -1,5 +1,7 @@
 # QuickStart
 
+[Apply AndroidGodEye for Release](0x02b-Apply-AndroidGodEye-for-Release_en)
+
 ## Step1 Dependencies
 
 `build.gradle` of Module project
@@ -119,8 +121,6 @@ GodEyeMonitor.work(context)
 ```java
 GodEyeMonitor.shutDown()
 ```
-
-[Apply AndroidGodEye for Release](0x02b-Apply-AndroidGodEye-for-Release_en)
 
 ## Install IDE Plugin
 
