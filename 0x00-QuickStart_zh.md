@@ -1,5 +1,7 @@
 # 快速开始
 
+[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
+
 ## STEP1 依赖引入
 
 在需要的Module的`build.gradle`中添加
@@ -124,8 +126,6 @@ GodEyeMonitor.shutDown()
 ```
 
 usb连上你的手机，接下来可以开始运行你的项目了！
-
-[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
 
 ## STEP4 安装IDE插件
 
