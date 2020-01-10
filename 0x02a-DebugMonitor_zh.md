@@ -1,6 +1,6 @@
 # DebugMonitor
 
-如果你想要在[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
+> 如果你想要在[生产环境使用AndroidGodEye](0x02b-Apply-AndroidGodEye-for-Release_zh)
 
 Debug Monitor实际上也是一种Consumer，它消费AndroidGodEye SDK产生的数据并通过websocket和http传输到浏览器前端看板
 
