@@ -18,19 +18,6 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withViewCanaryConf
 
 ## 数据生产与消费
 
-可以使用如下两种方式生产数据
-
-1. 在DebugMonitor Dashboard上点击ViewCanary模块上的inspect按钮
-2. 代码中调用`GodEyeHelper`中的API
-
-```java
-try {
-            GodEyeHelper.inspectView();
-        } catch (UninstallException e) {
-            e.printStackTrace();
-        }
-```
-
 使用如下方式监听模块输出的数据：
 
 ```java
@@ -45,7 +32,7 @@ try {
         }
 ```
 
-在点击inspect或调用inspectView之后就会进行view和layout的分析，分析完成之后进行输出，`viewIssueInfo`记录了顶部页面的所有view的层级信息和该页面中重绘的区域
+在页面布局变化比较大的情况下，ViewCanary就会开始分析页面布局，之后进行输出，`viewIssueInfo`记录了顶部页面的所有view的层级信息和该页面中重绘的区域
 
 ## DebugMonitor Dashboard
 

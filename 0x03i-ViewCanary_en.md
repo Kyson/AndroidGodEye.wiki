@@ -18,20 +18,7 @@ or
 
 ## Production and consumption of data
 
-You can produce data in two ways
-
-1. In the debug monitor dashboard, click the inspect button
-2. Call API in `GodEyeHelper` class
-
-```java
-try {
-            GodEyeHelper.inspectView();
-        } catch (UninstallException e) {
-            e.printStackTrace();
-        }
-```
-
-and use the following methods to observe the output:
+Use the following methods to observe the output:
 
 ```java
 try {
@@ -45,7 +32,7 @@ try {
         }
 ```
 
-After clicking inspect button or calling inspectView API, View and layout will be analysed. It will be output after the analysis is completed. The `viewIssueInfo` records all views level informations of the top page and the redraw areas in the page
+Analysing will be started after page layout changed a lot, and it will be output after the analysis is completed. The `viewIssueInfo` records all views level informations of the top page and the redraw areas in the page
 
 ## DebugMonitor Dashboard
 
