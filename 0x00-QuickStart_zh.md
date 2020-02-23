@@ -19,8 +19,7 @@ dependencies {
 }
 ```
 
-> VERSION_NAME参考 [Github release](https://github.com/Kyson/AndroidGodEye/releases)
-> 从版本3.1.3开始项目迁移到了androidx，如果你的项目没有使用androidx，那么请使用3.1.2及以下版本
+> VERSION_NAME参考 [Github release](https://github.com/Kyson/AndroidGodEye/releases)，从版本3.1.3开始项目迁移到了androidx，如果你的项目没有使用androidx，那么请使用3.1.2及以下版本
 
 ### [可选] 支持MethodCanary（方法耗时检测功能）
 
