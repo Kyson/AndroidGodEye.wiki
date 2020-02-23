@@ -20,6 +20,7 @@ dependencies {
 ```
 
 > VERSION_NAME [Github release](https://github.com/Kyson/AndroidGodEye/releases)
+> Migrated to androidx from Version 3.1.3, so if you don't use androidx, use version below 3.1.2
 
 ### [Optional] Support MethodCanary(A tool to monitor method time consuming)
 
