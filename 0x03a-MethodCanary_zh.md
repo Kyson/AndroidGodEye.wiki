@@ -9,10 +9,12 @@ MethodCanary需要先给项目插桩，所以需要依赖gradle plugin
 ```groovy
 buildscript {
     dependencies {
-        classpath "cn.hikyson.methodcanary:plugin:0.12.1"
+        classpath "cn.hikyson.methodcanary:plugin:PLUGIN_VERSION_NAME"
     }
 }
 ```
+
+> PLUGIN_VERSION_NAME参考 [MethodCanary github release](https://github.com/Kyson/MethodCanary/releases)
 
 在项目入口的主模块（apply plugin: 'com.android.application'的模块）的build.gradle中添加
 
@@ -34,7 +36,7 @@ GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withMethodCanaryCo
 <methodCanary maxMethodCountSingleThreadByCost="300" lowCostMethodThresholdMillis="10"/>
 ```
 
-- maxMethodCountSingleThreadByCost:：单个线程最多显示的方法数，按照方法耗时排序，默认300个
+- maxMethodCountSingleThreadByCost：单个线程最多显示的方法数，按照方法耗时排序，默认300个
 - lowCostMethodThresholdMillis：方法耗时最低阈值，低于阈值的方法不显示，默认10ms
 
 ## 数据的生产与消费
@@ -86,35 +88,45 @@ dashboard上点击开始，操作app，点击结束，查看方法耗时情况
 
 ## 和Android studio CPU profiler相比的优势
 
-- MethodCanary只会记录你关心的方法耗时（通过配置MethodCanary.js），而Android Studio cpu profiler记录了所有方法
+- MethodCanary只会记录你关心的方法耗时（通过配置AndroidGodEye-MethodCanary.js），而Android Studio cpu profiler记录了所有方法
 - MethodCanary速度很快，点击开始和结束查看几乎没有延时，而Android Studio cpu profiler通常需要有较长的分析时间
 - MethodCanary支持展示方法的耗时方法树，包含了耗时时间和耗时所占用的比重
 
-## MethodCanary.js文件的说明
+## AndroidGodEye-MethodCanary.js文件的说明
 
-`MethodCanary.js`放置在项目的根目录下，文件内容的样例如下:
+`AndroidGodEye-MethodCanary.js`放置在项目的根目录下，文件内容的样例如下:
 
 ```java
-function isExclude(classInfo,methodInfo){
-    if(
-    classInfo.name.startsWith('cn/hikyson/methodcanary/sample/R$')
-    || classInfo.name === 'cn/hikyson/methodcanary/sample/BuildConfig'){
-        return true
-    }
-    return false
-}
+/**
+    classInfo
+        {int access
+         String name
+         String superName
+         String[] interfaces}
 
+     methodInfo
+         {int access
+         String name
+         String desc}
+**/
 function isInclude(classInfo,methodInfo){
-    return classInfo.name.startsWith('cn/hikyson/methodcanary')
+    if(!classInfo.name.startsWith('cn/hikyson/methodcanary')){
+        return false;
+    }
+    if(classInfo.name.startsWith('cn/hikyson/methodcanary/samplelib/R$')
+            || classInfo.name === 'cn/hikyson/methodcanary/samplelib/BuildConfig'){
+            return false
+    }
+    return true
 }
 ```
 
-上述样例的含义是：所有类名为`cn/hikyson/methodcanary`开头的方法都需要插桩，但是需要把类名为`cn/hikyson/methodcanary/sample/R$`开头或者`cn/hikyson/methodcanary/sample/BuildConfig`开头的方法排除掉
+上述样例的含义是：所有类名是`cn/hikyson/methodcanary`开头的方法，排除`cn/hikyson/methodcanary/samplelib/R$`、`cn/hikyson/methodcanary/samplelib/BuildConfig`需要插桩。
 
 ### 特别注意
 
-1. 不能修改文件中这两个方法的名称和参数:`function isExclude(classInfo,methodInfo)` and `function isInclude(classInfo,methodInfo)`
-2. 这两个方法的返回值必须是bool类型，`isExclude`方法默认返回false，`isInclude`默认返回true
+1. 不能修改文件中方法的名称和参数:`function isInclude(classInfo,methodInfo)`
+2. 方法的返回值必须是bool类型，`isInclude`默认返回true
 3. 参数`classInfo`有如下字段可以使用: `int access`,`String name`,`String superName`,`String[] interfaces`
 4. 参数`methodInfo`有如下字段可以使用: `int access`,`String name`,`String desc`
-5. 使用javascript语言编写`MethodCanary.js`文件
+5. 使用javascript语言编写`AndroidGodEye-MethodCanary.js`文件

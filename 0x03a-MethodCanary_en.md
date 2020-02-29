@@ -9,10 +9,12 @@ In build.gradle of the project root directory
 ```groovy
 buildscript {
     dependencies {
-        classpath "cn.hikyson.methodcanary:plugin:0.12.1"
+        classpath "cn.hikyson.methodcanary:plugin:PLUGIN_VERSION_NAME"
     }
 }
 ```
+
+> PLUGIN_VERSION_NAME [MethodCanary github release](https://github.com/Kyson/MethodCanary/releases)
 
 Then in the build.gradle of the main module (apply plugin: 'com.android.application')
 
@@ -86,35 +88,45 @@ On the dashboard, click start, operate app, then click end to view the time cons
 
 ## Advantages over Android studio CPU profiler
 
-- MethodCanary only records the time-consuming of the methods you care about (by configuring MethodCanary.js), while Android studio CPU profiler records all the methods include Android framework's
+- MethodCanary only records the time-consuming of the methods you care about (by configuring AndroidGodEye-MethodCanary.js), while Android studio CPU profiler records all the methods include Android framework's
 - MethodCanary is very fast, there is almost no delay start and end, while Android studio CPU profiler usually needs a long analysis time
 - MethodCanary supports the time-consuming method tree of presentation methods, including time-consuming and proportion
 
-## Instructions of MethodCanary.js
+## Instructions of AndroidGodEye-MethodCanary.js
 
-`MethodCanary.js` is placed in the root directory of your project, An example of the file content is as follows:
+`AndroidGodEye-MethodCanary.js` should be placed in the root directory of your project. An example of the file content is as follows:
 
 ```java
-function isExclude(classInfo,methodInfo){
-    if(
-    classInfo.name.startsWith('cn/hikyson/methodcanary/sample/R$')
-    || classInfo.name === 'cn/hikyson/methodcanary/sample/BuildConfig'){
-        return true
-    }
-    return false
-}
+/**
+    classInfo
+        {int access
+         String name
+         String superName
+         String[] interfaces}
 
+     methodInfo
+         {int access
+         String name
+         String desc}
+**/
 function isInclude(classInfo,methodInfo){
-    return classInfo.name.startsWith('cn/hikyson/methodcanary')
+    if(!classInfo.name.startsWith('cn/hikyson/methodcanary')){
+        return false;
+    }
+    if(classInfo.name.startsWith('cn/hikyson/methodcanary/samplelib/R$')
+            || classInfo.name === 'cn/hikyson/methodcanary/samplelib/BuildConfig'){
+            return false
+    }
+    return true
 }
 ```
 
-The meaning of the above example is: all methods start with the class name of `cn/hikyson/methodcanary` need to be inserted, but the method names include `cn/hikyson/methodcanary/sample/R$` or `cn/hikyson/methodcanary/sample/BuildConfig` need to be excluded
+The meaning of the above example is: All methods start with the class name of `cn/hikyson/methodcanary` need to be injected code, but exclude `cn/hikyson/methodcanary/samplelib/R$` and `cn/hikyson/methodcanary/samplelib/BuildConfig`.
 
 ### Attentions
 
-1. The names and parameters of these methods in the file cannot be modified: `function isExclude(classInfo,methodInfo)` and `function isInclude(classInfo,methodInfo)`
-2. The return values of these methods must be bool type, the `isExclude` method returns false by default, and the `isInclude` method returns true by default
+1. The names and parameters of the method in the file cannot be modified: `function isInclude(classInfo,methodInfo)`
+2. The return values of the method must be bool type, `isInclude` method returns true by default
 3. The parameter `classInfo` has the following fields: `int access`,`String name`,`String superName`,`String[] interfaces`
 4. The parameter `methodInfo` has the following fields: `int access`,`String name`,`String desc`
-5. Write `MethodCanary.js` file in JavaScript language
+5. Write `AndroidGodEye-MethodCanary.js` file in JavaScript language

@@ -44,7 +44,7 @@ buildscript {
 apply plugin: 'cn.hikyson.methodcanary.plugin'
 ```
 
-Create js file `MethodCanary.js` in project root directory to config MethodCanary, sample:
+Create js file named `AndroidGodEye-MethodCanary.js` in project root directory to config MethodCanary, sample:
 
 ```javascript
 /**
@@ -59,16 +59,12 @@ Create js file `MethodCanary.js` in project root directory to config MethodCanar
          String name
          String desc}
 **/
-function isExclude(classInfo,methodInfo){
-    return false
-}
-
 function isInclude(classInfo,methodInfo){
-    return classInfo.name.startsWith('cn/hikyson/godeyedemo'))
+    return classInfo.name.startsWith('cn/hikyson/godeye/sample')
 }
 ```
 
-[How to config MethodCanary.js](0x03a-MethodCanary_en)
+[How to write AndroidGodEye-MethodCanary.js](0x03a-MethodCanary_en)
 
 ## Step2 Initialize And Install Modules
 

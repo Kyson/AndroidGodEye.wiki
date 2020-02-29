@@ -44,31 +44,15 @@ buildscript {
 apply plugin: 'cn.hikyson.methodcanary.plugin'
 ```
 
-在项目根目录下新建js文件：`MethodCanary.js`用于配置MethodCanary的插桩逻辑，内容样例如下：
+在项目根目录下新建js文件：`AndroidGodEye-MethodCanary.js`用于配置MethodCanary的插桩逻辑，内容样例如下：
 
 ```javascript
-/**
-    classInfo
-        {int access
-         String name
-         String superName
-         String[] interfaces}
-
-     methodInfo
-         {int access
-         String name
-         String desc}
-**/
-function isExclude(classInfo,methodInfo){
-    return false
-}
-
 function isInclude(classInfo,methodInfo){
-    return classInfo.name.startsWith('cn/hikyson/godeyedemo'))
+    return classInfo.name.startsWith('cn/hikyson/godeye/sample')
 }
 ```
 
-[如何配置MethodCanary.js](0x03a-MethodCanary_zh)
+[如何配置AndroidGodEye-MethodCanary.js](0x03a-MethodCanary_zh)
 
 ## STEP2 初始化并安装所需模块
 
