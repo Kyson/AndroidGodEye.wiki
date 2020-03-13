@@ -1,5 +1,20 @@
 # 快速开始
 
+## 前提条件
+
+- 首先确认你的项目是否兼容java8，因为AndroidGodEye使用了java8的语法
+
+```groovy
+android {
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+}
+```
+
+- 其次你的项目需要迁移至androidx，从版本3.1.3开始AndroidGodEye迁移到了androidx，如果你的项目没有使用androidx，那么只能使用3.1.2及以下版本
+
 ## STEP1 依赖引入
 
 在需要的Module的`build.gradle`中添加
@@ -19,7 +34,7 @@ dependencies {
 }
 ```
 
-> VERSION_NAME参考 [Github release](https://github.com/Kyson/AndroidGodEye/releases)，从版本3.1.3开始项目迁移到了androidx，如果你的项目没有使用androidx，那么请使用3.1.2及以下版本
+> VERSION_NAME参考 [Github release](https://github.com/Kyson/AndroidGodEye/releases)
 
 ### [可选] 支持MethodCanary（方法耗时检测功能）
 

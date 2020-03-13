@@ -1,5 +1,20 @@
 # QuickStart
 
+## Prerequisite
+
+- Because AndroidGodEye use java8, so make sure your android projest support it.
+
+```groovy
+android {
+    compileOptions {
+        sourceCompatibility 1.8
+        targetCompatibility 1.8
+    }
+}
+```
+
+- Secondly, because AndroidGodEye has been migrated to androidx since version 3.1.3, so your project needs to be migrated to androidx,if not in this case, use version 3.1.2 or below.
+
 ## Step1 Dependencies
 
 `build.gradle` of Module project
