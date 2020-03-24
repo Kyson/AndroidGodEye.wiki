@@ -5,7 +5,7 @@
 如果你使用OkHttp来发送网络请求，可以在项目中添加依赖
 
 ```groovy
-implementation project(':android-godeye-toolboxes:android-godeye-okhttp')
+implementation 'cn.hikyson.godeye:godeye-okhttp:VERSION_NAME'
 ```
 
 ## 安装

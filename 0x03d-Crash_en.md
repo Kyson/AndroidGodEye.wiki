@@ -5,7 +5,7 @@
 AndroidGodEye's crash collection module depends on the open source project [xCrash](https://github.com/iqiyi/xCrash), so you need to add the dependency in your project, otherwise the crash module will fail to install (if you don't need the crash collection function, you can ignore this failure information and remove this dependency)
 
 ```groovy
-implementation project(':android-godeye-toolboxes:android-godeye-xcrash')
+implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
 ```
 
 > Support Java and native crash

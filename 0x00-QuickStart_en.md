@@ -31,6 +31,8 @@ dependencies {
     implementation 'cn.hikyson.godeye:godeye-okhttp:VERSION_NAME'
     // Extra module, help to monitor crash/ANR
     implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
+    // Extra module, help to monitor memory leak
+    implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 }
 ```
 

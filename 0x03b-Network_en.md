@@ -5,7 +5,7 @@
 If you use OkHttp to send network requests, you can add dependency to the project as following:
 
 ```groovy
-implementation project(':android-godeye-toolboxes:android-godeye-okhttp')
+implementation 'cn.hikyson.godeye:godeye-okhttp:VERSION_NAME'
 ```
 
 ## Install

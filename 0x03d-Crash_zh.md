@@ -5,7 +5,7 @@
 AndroidGodEye的Crash收集模块使用了开源项目[xCrash](https://github.com/iqiyi/xCrash)，所以你需要在项目中添加依赖，否则Crash模块会安装失败（当然如果你不需要Crash收集功能的话可以忽略这个失败信息）
 
 ```groovy
-implementation project(':android-godeye-toolboxes:android-godeye-xcrash')
+implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
 ```
 
 > 支持Java和Native崩溃
