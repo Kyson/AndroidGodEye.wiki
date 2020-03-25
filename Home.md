@@ -2,6 +2,8 @@
 
 AndroidGodEye is a tool to monitor app performance.
 
+[Changelog](https://github.com/Kyson/AndroidGodEye/blob/master/CHANGELOG.md)
+
 ## English
 
 ### Summary

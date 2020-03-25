@@ -15,16 +15,14 @@ implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 Use the following configuration to install
 
 ```java
-GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withLeakConfig(new GodEyeConfig.LeakConfig(true)).build());
+GodEye.instance().install(GodEyeConfig.defaultConfigBuilder().withLeakConfig(new GodEyeConfig.LeakConfig()).build());
 ```
 
 or
 
 ```xml
-<leakCanary debug="true" />
+<leakCanary />
 ```
-
-The `debug` indicates whether to use it in the debug environment. If it is true, it will analyze all the leaked information. If it is false, it will only show whether the page is leaked, and no more detail information.
 
 ## Production and consumption of data
 
@@ -42,9 +40,7 @@ try {
         }
 ```
 
-`leakInfo` will be output after analyzd leak info
-
-Because the analysising consumes CPU and memory very much, so you should set the `debug` to false in the production.
+`leakInfo` will be output after analyzd leak info.
 
 ## DebugMonitor Dashboard
 

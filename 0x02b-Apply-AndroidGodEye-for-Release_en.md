@@ -23,7 +23,7 @@ Because some modules have some impact on performance, you need to pay special at
 |CPU|Cpu info of device and app|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |BATTERY|Battery info|Yes|-|
 |FPS|Fps info|Not recommend|Will be slight impact on the performance, Use SM module if you want to detect the jamming|
-|LEAK_CANARY|Detect memory leak|Yes|In the module configuration of leak, please set `debug` to false, so that it only detect the leak event but not the leaked GC root path and other details, which can be used for production statistics|
+|LEAK_CANARY|Detect memory leak|No|Can not be installed when release|
 |HEAP|Heap memory|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |PSS|Pss|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |RAM|Ram|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|

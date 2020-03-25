@@ -1,6 +1,7 @@
 # Catalog
 
 - [Home(Wiki首页)](home)
+- [Changelog](https://github.com/Kyson/AndroidGodEye/blob/master/CHANGELOG.md)
 
 ## English
 
