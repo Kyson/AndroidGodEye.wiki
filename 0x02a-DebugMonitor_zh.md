@@ -4,14 +4,6 @@
 
 Debug Monitor实际上也是一种Consumer，它消费AndroidGodEye SDK产生的数据并通过websocket和http传输到浏览器前端看板
 
-DebugMonitor的流程大致为：`调用GodEyeMonitor.work()方法(开启server) -> open dashboard(开启client) -> 调用GodEyeMonitor.shutdown()方法（一般并不需要shutdown）`
-
-调用`GodEyeMonitor.work(Context context)`来启动DebugMonitor server
-
-## API
-
-![android_god_eye_entrance_godeyemonitor.png](ART/android_god_eye_entrance_godeyemonitor.png)
-
 ## DebugMonitor Dashboard
 
 打开Dashboard的有几种方式：
@@ -23,7 +15,8 @@ DebugMonitor的流程大致为：`调用GodEyeMonitor.work()方法(开启server)
 
 ## Change Port
 
-调用`GodEyeMonitor.work(Context context)`方法来启动DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以修改，改为调用`GodEyeMonitor.work(Context context, int port)`方法来指定端口，在插件或者命令行询问端口的时候输入修改后的端口即可
+DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以通过更改资源`    <integer name="android_god_eye_monitor_port">5390</integer>
+`修改
 
 ## 预览
 

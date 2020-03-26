@@ -25,8 +25,8 @@ dependencies {
     implementation 'cn.hikyson.godeye:godeye-core:VERSION_NAME'
     // Debug包配置Debug看板
     debugImplementation 'cn.hikyson.godeye:godeye-monitor:VERSION_NAME'
-    // Release包不需要监控看板
-    releaseImplementation 'cn.hikyson.godeye:godeye-monitor-no-op:VERSION_NAME'
+    // From Version 3.4.0, godeye-monitor-no-op has been removed.
+    // releaseImplementation 'cn.hikyson.godeye:godeye-monitor-no-op:VERSION_NAME'
     // 额外依赖，如果项目使用OkHttp作为网络请求可以用这个库完成网络监控
     implementation 'cn.hikyson.godeye:godeye-okhttp:VERSION_NAME'
     // 额外依赖，添加此依赖可以完成Crash监控，如果不依赖则无法监控Crash（安装了也不会生效）
@@ -38,7 +38,7 @@ dependencies {
 
 > VERSION_NAME参考 [Github release](https://github.com/Kyson/AndroidGodEye/releases)
 
-### [可选] 支持MethodCanary（方法耗时检测功能）
+### 支持页面生命周期耗时检测和方法耗时检测MethodCanary
 
 在Root Project的`build.gradle`中添加
 
@@ -59,7 +59,15 @@ buildscript {
 
 ```groovy
 apply plugin: 'cn.hikyson.methodcanary.plugin'
+AndroidGodEye {
+    enableMethodTracer true // 方法耗时检测，注意，生产包中关闭它
+    enableLifecycleTracer true // 页面生命周期检测
+    instrumentationRuleFilePath 'AndroidGodEye-MethodCanary.js'
+    instrumentationRuleIncludeClassNamePrefix(['cn/hikyson/godeyedemo'])
+}
 ```
+
+`instrumentationRuleIncludeClassNamePrefix` 指定你希望监控的方法包名
 
 在项目根目录下新建js文件：`AndroidGodEye-MethodCanary.js`用于配置MethodCanary的插桩逻辑，内容样例如下：
 
@@ -71,62 +79,28 @@ function isInclude(classInfo,methodInfo){
 
 [如何配置AndroidGodEye-MethodCanary.js](0x03a-MethodCanary_zh)
 
-## STEP2 初始化并安装所需模块
+## Step2 修改AndroidGodEye的配置
 
-Application中初始化:
+你可以修改AndroidGodEye的一些配置
 
-```java
-GodEye.instance().init(this);
+```groovy
+buildTypes {
+        release {
+            resValue("bool", "android_god_eye_manual_install", "false") // 是否手动安装，默认false
+            resValue("bool", "android_god_eye_need_notification", "false") // 是否展示通知栏，默认false，生产环境请关闭
+            resValue("integer", "android_god_eye_monitor_port", "5390") // Monitor端口，默认5390
+            resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/install.config") // 安装配置文件在assets中的路径
+        }
+        debug {
+            resValue("bool", "android_god_eye_manual_install", "false")
+            resValue("bool", "android_god_eye_need_notification", "true")
+            resValue("integer", "android_god_eye_monitor_port", "5390")
+            resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/install.config")
+        }
+    }
 ```
 
-模块安装，GodEye类是AndroidGodEye的核心类，所有模块由它提供。
-
-使用`GodEye.instance().install(GodEyeConfig);`进行安装，建议在Application onCreate中：
-
-```java
-if (ProcessUtils.isMainProcess(this)) {//install in main process
-    GodEye.instance().install(GodEyeConfig.fromAssets("assets path"));
-}
-```
-
-install方法可以重复调用，每次调用会安装还未安装的模块
-
-`GodEyeConfig`有几种构建方式
-
-1. （一般使用方式）从XML类型assets目录安装`GodEyeConfig.fromAssets("assets path")`
-2. 从XML类型的InputStream安装`GodEyeConfig.fromInputStream(InputStream)`
-3. 默认配置`GodEyeConfig.defaultConfig()`
-
-XML样例:[install.config](https://raw.githubusercontent.com/Kyson/AndroidGodEye/master/android-godeye-sample/src/main/assets/android-godeye-config/install.config)
-
-### [可选] 卸载
-
-Uninstall方法会将目前已经安装的模块全部卸载，一般不需要调用
-
-```java
-// 卸载已经安装的所有模块
-GodEye.instance().uninstall();
-```
-
-## STEP3 安装性能可视化面板
-
-GodEyeMonitor类是AndroidGodEye的性能可视化面板的主要类，用来开始或者停止性能可视化面板的监控。
-
-开启性能可视化面板：
-
-```java
-GodEyeMonitor.work(context)
-```
-
-### [可选] 关闭面板
-
-```java
-GodEyeMonitor.shutDown()
-```
-
-usb连上你的手机，接下来可以开始运行你的项目了！
-
-## STEP4 安装IDE插件
+## STEP3 安装IDE插件
 
 在AndroidStudio中安装AndroidGodEye插件，在AndroidStudio plugin中直接搜索AndroidGodEye即可，安装完之后会在工具栏中出现AndroidGodEye的icon，点击即可在浏览器中打开性能监控面板。
 
@@ -137,3 +111,8 @@ usb连上你的手机，接下来可以开始运行你的项目了！
 [端口冲突修改端口](0x02a-DebugMonitor_zh)
 
 完成，你现在可以在Debug看板中看到你的App的性能了
+
+注：手机USB连接电脑，打开开发者选项，允许USB调试
+
+> 如果你不想自动安装可以修改资源文件`<bool name="android_god_eye_manual_install">true</bool>`
+> 3.4.0版本以下需要更多步骤 [QuickStart_3.3.x](0x00-QuickStart_zh_3_3_x.md)

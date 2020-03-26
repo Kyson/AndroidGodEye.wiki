@@ -16,6 +16,16 @@ You may want to use AndroidGodEye to monitor the real user's app performance in 
         }
 ```
 
+## Close notification
+
+```groovy
+release {
+    resValue("bool", "android_god_eye_need_notification", "false")
+}
+```
+
+## Module config
+
 Because some modules have some impact on performance, you need to pay special attention to the following points if you use AndroidGodEye in a production environment:
 
 |Module Name|Desc|Can apply for release|Note|
@@ -28,13 +38,13 @@ Because some modules have some impact on performance, you need to pay special at
 |PSS|Pss|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |RAM|Ram|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |NETWORK|Network info|Yes|-|
-|SM|Detect jamming|Yes|Note that you must set `debugNotify` to `false` in the module configuration, and pay attention to set the threshold to prevent too many reports from impacting performance|
+|SM|Detect jamming|Yes|Pay attention to set the threshold to prevent too many reports from impacting performance|
 |STARTUP|Startup metric|Yes|-|
 |TRAFFIC|Traffic of device and app|Yes|-|
 |CRASH|Detect java、native crash and ANR|Yes|-|
 |THREAD|Thread dump of app|Yes|Reporting every period of time is meaningless for data statistics, but it can be used for troubleshooting of single user|
 |PAGELOAD|Page(Activity and Fragment) lifecycle and load time metric|Yes|-|
-|METHOD_CANARY|Methods time cost metric|No|Please do not `apply plugin: 'cn.hikyson.methodcanary.plugin'` in `build.gradle` of Application Module Project(`'com.android.application'`)|
+|METHOD_CANARY|Methods time cost metric|No|`'cn.hikyson.methodcanary.plugin'` config `AndroidGodEye { enableMethodTracer false }`|
 |APP_SIZE|App size of apk code、storage and cache|Yes|-|
 |VIEW_CANARY|Detect complex layout hierarchy and overdraw|Not recommend|Will be slight impact on the performance|
 |IMAGE_CANARY|Detect unreasonable memory use of image|Yes|-|

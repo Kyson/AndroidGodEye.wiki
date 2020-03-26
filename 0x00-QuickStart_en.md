@@ -25,8 +25,8 @@ dependencies {
     implementation 'cn.hikyson.godeye:godeye-core:VERSION_NAME'
     // Debug dashboard
     debugImplementation 'cn.hikyson.godeye:godeye-monitor:VERSION_NAME'
-    // Release no dashboard
-    releaseImplementation 'cn.hikyson.godeye:godeye-monitor-no-op:VERSION_NAME'
+    // From Version 3.4.0, godeye-monitor-no-op has been removed.
+    // releaseImplementation 'cn.hikyson.godeye:godeye-monitor-no-op:VERSION_NAME'
     // Extra module, help to monitor network
     implementation 'cn.hikyson.godeye:godeye-okhttp:VERSION_NAME'
     // Extra module, help to monitor crash/ANR
@@ -38,7 +38,7 @@ dependencies {
 
 > VERSION_NAME [Github release](https://github.com/Kyson/AndroidGodEye/releases), Migrated to androidx from Version 3.1.3, so if you don't use androidx, use version below 3.1.2
 
-### [Optional] Support MethodCanary(A tool to monitor method time consuming)
+### Support page lifecycle method time cost monitor and MethodCanary
 
 `build.gradle` of Root Project:
 
@@ -59,7 +59,15 @@ buildscript {
 
 ```groovy
 apply plugin: 'cn.hikyson.methodcanary.plugin'
+AndroidGodEye {
+    enableMethodTracer true // Need method monitor, Attention, close it when in production
+    enableLifecycleTracer true // need page lifecycle method monitor
+    instrumentationRuleFilePath 'AndroidGodEye-MethodCanary.js'
+    instrumentationRuleIncludeClassNamePrefix(['cn/hikyson/godeyedemo'])
+}
 ```
+
+Change `instrumentationRuleIncludeClassNamePrefix` to your app package name you want to monitor
 
 Create js file named `AndroidGodEye-MethodCanary.js` in project root directory to config MethodCanary, sample:
 
@@ -83,57 +91,28 @@ function isInclude(classInfo,methodInfo){
 
 [How to write AndroidGodEye-MethodCanary.js](0x03a-MethodCanary_en)
 
-## Step2 Initialize And Install Modules
+## Step2 Change config of AndroidGodEye
 
-GodEye class is entrance for this step, almost all apis are provided by it.
+You can change config of AndroidGodEye like this:
 
-Init first in your application:
-
-```java
-GodEye.instance().init(this);
+```groovy
+buildTypes {
+        release {
+            resValue("bool", "android_god_eye_manual_install", "false")
+            resValue("bool", "android_god_eye_need_notification", "false")
+            resValue("integer", "android_god_eye_monitor_port", "5390")
+            resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/install.config")
+        }
+        debug {
+            resValue("bool", "android_god_eye_manual_install", "false")
+            resValue("bool", "android_god_eye_need_notification", "true")
+            resValue("integer", "android_god_eye_monitor_port", "5390")
+            resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/install.config")
+        }
+    }
 ```
 
-Install modules in `application onCreate`, Repeated calls of this method will install modules that have not been installed.
-
-```java
-if (ProcessUtils.isMainProcess(this)) {//install in main process
-    GodEye.instance().install(GodEyeConfig.fromAssets("assets path"));
-}
-```
-
-There are several ways to build `GodEyeConfig`
-
-1. (General usage)Install from XML type assets directory:`GodEyeConfig.fromAssets("assets path")`
-2. Install from XML type InputStream:`GodEyeConfig.fromInputStream(InputStream)`
-3. Default configuration:`GodEyeConfig.defaultConfig()`
-
-XML Sample:[install.config](https://raw.githubusercontent.com/Kyson/AndroidGodEye/master/android-godeye-sample/src/main/assets/android-godeye-config/install.config)
-
-### [Optional] Uninstall Modules
-
-Uninstall modules when you don't need it(not recommend):
-
-```java
-GodEye.instance().uninstall();
-```
-
-## Step3 Install Performance Visualization Dashboard
-
-GodEyeMonitor class is entrance for this step.
-
-Start performance visualization dashboard:
-
-```java
-GodEyeMonitor.work(context)
-```
-
-### [Optional] Stop it
-
-```java
-GodEyeMonitor.shutDown()
-```
-
-## Step4 Install IDE Plugin
+## Step3 Install IDE Plugin
 
 Install Android Studio plug-in(Search AndroidGodEye in Android Studio plugin setting),Then you can find AndroidGodEye in main toolbar,click it and it will open dashboard in browser.
 
@@ -144,3 +123,7 @@ Install Android Studio plug-in(Search AndroidGodEye in Android Studio plugin set
 [Modify port when port conflict](0x02a-DebugMonitor_en)
 
 Now enjoy it!
+
+Note:Connect android device and pc with USB, open developer mode and allow debug by USB
+
+> Version below 3.4.0 need more steps [QuickStart_3.3.x](0x00-QuickStart_en_3_3_x.md)
