@@ -114,5 +114,4 @@ buildTypes {
 
 注：手机USB连接电脑，打开开发者选项，允许USB调试
 
-> 如果你不想自动安装可以修改资源文件`<bool name="android_god_eye_manual_install">true</bool>`
 > 3.4.0版本以下需要更多步骤 [QuickStart_3.3.x](0x00-QuickStart_zh_3_3_x.md)
