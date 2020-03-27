@@ -32,7 +32,7 @@ dependencies {
     // Extra module, help to monitor crash/ANR
     implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
     // Extra module, help to monitor memory leak
-    implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
+    debugImplementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 }
 ```
 
@@ -60,7 +60,7 @@ buildscript {
 ```groovy
 apply plugin: 'cn.hikyson.methodcanary.plugin'
 AndroidGodEye {
-    enableMethodTracer true // Need method monitor, Attention, close it when in production
+    enableMethodTracer true // Need method monitor, Attention, close it when in production, e.g: !gradle.startParameter.taskNames.contains("assembleRelease")
     enableLifecycleTracer true // need page lifecycle method monitor
     instrumentationRuleFilePath 'AndroidGodEye-MethodCanary.js'
     instrumentationRuleIncludeClassNamePrefix(['cn/hikyson/godeyedemo'])

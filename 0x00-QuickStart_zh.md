@@ -32,7 +32,7 @@ dependencies {
     // 额外依赖，添加此依赖可以完成Crash监控，如果不依赖则无法监控Crash（安装了也不会生效）
     implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
     // 额外依赖，添加此依赖可以监控内存泄漏，如果不依赖则无法监控（安装了也不会生效），如果你也依赖了LeakCanary则无法依赖这个库，否则你项目中的LeakCanary会失效
-    implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
+    debugImplementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 }
 ```
 
@@ -60,7 +60,7 @@ buildscript {
 ```groovy
 apply plugin: 'cn.hikyson.methodcanary.plugin'
 AndroidGodEye {
-    enableMethodTracer true // 方法耗时检测，注意，生产包中关闭它
+    enableMethodTracer true // 方法耗时检测，注意，生产包中关闭它，举例，这里可以这么写：!gradle.startParameter.taskNames.contains("assembleRelease")
     enableLifecycleTracer true // 页面生命周期检测
     instrumentationRuleFilePath 'AndroidGodEye-MethodCanary.js'
     instrumentationRuleIncludeClassNamePrefix(['cn/hikyson/godeyedemo'])
