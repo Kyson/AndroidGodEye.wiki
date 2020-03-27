@@ -100,6 +100,8 @@ buildTypes {
     }
 ```
 
+> 如果你想要自己手动安装，指定 `android_god_eye_manual_install` 为 `true`
+
 ## STEP3 安装IDE插件
 
 在AndroidStudio中安装AndroidGodEye插件，在AndroidStudio plugin中直接搜索AndroidGodEye即可，安装完之后会在工具栏中出现AndroidGodEye的icon，点击即可在浏览器中打开性能监控面板。

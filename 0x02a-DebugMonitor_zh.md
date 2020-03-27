@@ -15,8 +15,15 @@ Debug Monitor实际上也是一种Consumer，它消费AndroidGodEye SDK产生的
 
 ## Change Port
 
-DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以通过更改资源`    <integer name="android_god_eye_monitor_port">5390</integer>
-`修改
+DebugMonitor的时候端口默认为5390，如果产生端口冲突的话可以通过更改资源`<integer name="android_god_eye_monitor_port">5390</integer>` 或者下面这样配置：
+
+```groovy
+buildTypes {
+        release {
+            resValue("integer", "android_god_eye_monitor_port", "5390")
+        }
+    }
+```
 
 ## 预览
 

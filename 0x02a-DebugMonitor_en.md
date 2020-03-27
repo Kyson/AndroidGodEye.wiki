@@ -15,7 +15,15 @@ There are several ways to open the dashboard:
 
 ## Change Port
 
-Debug monitor server's default port is 5390. You can specify the port by change resource `<integer name="android_god_eye_monitor_port">5390</integer>`
+Debug monitor server's default port is 5390. You can specify the port by change resource `<integer name="android_god_eye_monitor_port">5390</integer>` or like this:
+
+```groovy
+buildTypes {
+        release {
+            resValue("integer", "android_god_eye_monitor_port", "5390")
+        }
+    }
+```
 
 ## Preview
 

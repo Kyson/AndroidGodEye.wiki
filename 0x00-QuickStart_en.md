@@ -112,6 +112,8 @@ buildTypes {
     }
 ```
 
+> If you want to install manual, specify `android_god_eye_manual_install` to `true`
+
 ## Step3 Install IDE Plugin
 
 Install Android Studio plug-in(Search AndroidGodEye in Android Studio plugin setting),Then you can find AndroidGodEye in main toolbar,click it and it will open dashboard in browser.
