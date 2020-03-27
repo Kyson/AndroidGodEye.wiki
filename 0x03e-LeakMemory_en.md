@@ -8,7 +8,29 @@ AndroidGodEye use LeakCanary to analyze memory leak, you need to add dependency 
 implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 ```
 
-> This library is conflict with Leakcanary, if you have already depends on Leakcanary, you should add this dependency
+If you already have LeakCanary in your project, it may has come conflicts. Please delete this dependency and send leak memory info to Leak module of AndroidGodEye like this:
+
+```java
+LeakCanary.setConfig(new LeakCanary.Config().newBuilder()
+        .onHeapAnalyzedListener(new OnHeapAnalyzedListener() {
+            @Override
+            public void onHeapAnalyzed(@NotNull HeapAnalysis heapAnalysis) {
+                if (heapAnalysis instanceof HeapAnalysisFailure) {
+                    return;
+                }
+                if (!(heapAnalysis instanceof HeapAnalysisSuccess)) {
+                    return;
+                }
+                final HeapAnalysisSuccess analysisSuccess = (HeapAnalysisSuccess) heapAnalysis;
+                IteratorUtil.forEach(analysisSuccess.getAllLeaks().iterator(), new Consumer<shark.Leak>() {
+                    @Override
+                    public void accept(shark.Leak leak) {
+                        GodEye.instance().<Leak>getModule(GodEye.ModuleName.LEAK_CANARY).produce(new LeakInfo(analysisSuccess.getCreatedAtTimeMillis(), analysisSuccess.getAnalysisDurationMillis(), leak));
+                    }
+                });
+            }
+        }).build());
+```
 
 ## Install
 

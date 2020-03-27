@@ -10,6 +10,19 @@ implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
 
 > 支持Java和Native崩溃
 
+如果你的项目中已经有xCrash，可能会存在配置冲突，请删除此依赖，并在已有的xCrash回调中发送数据至AndroidGodEye的Crash模块：
+
+```java
+try {
+    CrashInfo crashInfo = new CrashInfo();
+    crashInfo.crashTime = FORMATTER_2.format(new Date());
+    ...
+    GodEye.instance().<Crash>getModule(GodEye.ModuleName.CRASH).produce(Arrays.asList(crashInfo));
+} catch (UninstallException e) {
+    e.printStackTrace();
+}
+```
+
 ## 安装
 
 使用如下配置进行安装

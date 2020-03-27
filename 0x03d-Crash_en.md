@@ -10,6 +10,19 @@ implementation 'cn.hikyson.godeye:godeye-xcrash:VERSION_NAME'
 
 > Support Java and native crash
 
+If you have xCrash in your project, then it will has come conflicts with the xCrash config. Please delete this dependency and send crash info to Crash module of AndroidGodEye like this:
+
+```java
+try {
+    CrashInfo crashInfo = new CrashInfo();
+    crashInfo.crashTime = FORMATTER_2.format(new Date());
+    ...
+    GodEye.instance().<Crash>getModule(GodEye.ModuleName.CRASH).produce(Arrays.asList(crashInfo));
+} catch (UninstallException e) {
+    e.printStackTrace();
+}
+```
+
 ## Install
 
 Use the following configuration to install

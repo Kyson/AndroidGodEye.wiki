@@ -8,7 +8,29 @@ AndroidGodEye依赖LeakCanary来提供内存泄漏分析服务，请添加如下
     implementation 'cn.hikyson.godeye:godeye-leakcanary:VERSION_NAME'
 ```
 
-> 这个库和LeakCanary有冲突，如果你的项目已经在使用LeakCanary，那么不要依赖此库，否则会影响你现有的LeakCanary
+如果你的项目中已经有LeakCanary依赖，那么不要依赖这个库，并且在发生内存泄漏的时候给AndroidGodEye的Leak模块发送数据：
+
+```java
+LeakCanary.setConfig(new LeakCanary.Config().newBuilder()
+        .onHeapAnalyzedListener(new OnHeapAnalyzedListener() {
+            @Override
+            public void onHeapAnalyzed(@NotNull HeapAnalysis heapAnalysis) {
+                if (heapAnalysis instanceof HeapAnalysisFailure) {
+                    return;
+                }
+                if (!(heapAnalysis instanceof HeapAnalysisSuccess)) {
+                    return;
+                }
+                final HeapAnalysisSuccess analysisSuccess = (HeapAnalysisSuccess) heapAnalysis;
+                IteratorUtil.forEach(analysisSuccess.getAllLeaks().iterator(), new Consumer<shark.Leak>() {
+                    @Override
+                    public void accept(shark.Leak leak) {
+                        GodEye.instance().<Leak>getModule(GodEye.ModuleName.LEAK_CANARY).produce(new LeakInfo(analysisSuccess.getCreatedAtTimeMillis(), analysisSuccess.getAnalysisDurationMillis(), leak));
+                    }
+                });
+            }
+        }).build());
+```
 
 ## 安装
 
