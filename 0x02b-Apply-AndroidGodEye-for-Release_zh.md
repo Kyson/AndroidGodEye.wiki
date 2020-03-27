@@ -16,11 +16,12 @@
         }
 ```
 
-## 关闭通知
+## 生产配置
 
 ```groovy
 release {
-    resValue("bool", "android_god_eye_need_notification", "false")
+    resValue("bool", "android_god_eye_need_notification", "false") // 关闭通知
+    resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // 指定不同的模块配置文件
 }
 ```
 

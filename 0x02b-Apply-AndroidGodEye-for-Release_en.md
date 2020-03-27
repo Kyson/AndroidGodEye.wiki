@@ -16,11 +16,12 @@ You may want to use AndroidGodEye to monitor the real user's app performance in 
         }
 ```
 
-## Close notification
+## Release config
 
 ```groovy
 release {
-    resValue("bool", "android_god_eye_need_notification", "false")
+    resValue("bool", "android_god_eye_need_notification", "false") // close notification
+    resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // specify different module config
 }
 ```
 
