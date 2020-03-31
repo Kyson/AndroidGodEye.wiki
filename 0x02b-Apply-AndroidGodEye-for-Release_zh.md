@@ -18,16 +18,35 @@
 
 ## 生产配置
 
+生产包中的配置需要修改2个地方
+
+### 一、关闭通知
+
 ```groovy
-release {
-    resValue("bool", "android_god_eye_need_notification", "false") // 关闭通知
-    resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // 指定不同的模块配置文件
+buildTypes {
+  release {
+      // 关闭通知
+      resValue("bool", "android_god_eye_need_notification", "false") 
+  }
 }
 ```
 
-## 模块配置
+### 二、 修改模块配置
 
-由于部分模块对性能会有一定影响，所以如果在生产环境使用AndroidGodEye需要特别注意:
+由于一些模块会对性能有影响，所以不适合在线上使用
+
+```groovy
+buildTypes {
+  release {
+      // 指定不同的模块配置路径
+      resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") 
+  }
+}
+```
+
+#### 模块配置细节说明
+
+> 不需要的模块可以不在xml文件中声明
 
 |模块名称|描述|是否可在生产使用|说明|
 |-------|---|-------------|---|
