@@ -32,7 +32,9 @@ buildTypes {
 ```
 
 ### Step1 Change module config
- 
+
+Because some modules have some impact on performance, you should change module config in production environment:
+
 ```groovy
 buildTypes {
   release {
@@ -44,7 +46,7 @@ buildTypes {
 
 #### Module config details
 
-Because some modules have some impact on performance, you need to pay special attention to the following points if you use AndroidGodEye in a production environment:
+> Removed module declaraction in xml file if you don't need it
 
 |Module Name|Desc|Can apply for release|Note|
 |-----------|----|----------------------|---|
