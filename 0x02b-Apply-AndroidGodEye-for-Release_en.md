@@ -25,7 +25,8 @@ There are 2 Steps:
 ```groovy
 buildTypes {
   release {
-      resValue("bool", "android_god_eye_need_notification", "false") // close notification
+      // close notification
+      resValue("bool", "android_god_eye_need_notification", "false") 
   }
 }
 ```
@@ -35,8 +36,8 @@ buildTypes {
 ```groovy
 buildTypes {
   release {
-      resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // 
-specify different module config
+      // specify different module config
+      resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") 
   }
 }
 ```
