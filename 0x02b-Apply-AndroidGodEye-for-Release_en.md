@@ -18,14 +18,30 @@ You may want to use AndroidGodEye to monitor the real user's app performance in 
 
 ## Release config
 
+There are 2 Steps:
+
+### Step0 Close notification
+
 ```groovy
-release {
-    resValue("bool", "android_god_eye_need_notification", "false") // close notification
-    resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // specify different module config
+buildTypes {
+  release {
+      resValue("bool", "android_god_eye_need_notification", "false") // close notification
+  }
 }
 ```
 
-## Module config
+### Step1 Change module config
+ 
+```groovy
+buildTypes {
+  release {
+      resValue("string", "android_god_eye_install_assets_path", "android-godeye-config/release_install.config") // 
+specify different module config
+  }
+}
+```
+
+#### Module config details
 
 Because some modules have some impact on performance, you need to pay special attention to the following points if you use AndroidGodEye in a production environment:
 
@@ -49,3 +65,5 @@ Because some modules have some impact on performance, you need to pay special at
 |APP_SIZE|App size of apk code、storage and cache|Yes|-|
 |VIEW_CANARY|Detect complex layout hierarchy and overdraw|Not recommend|Will be slight impact on the performance|
 |IMAGE_CANARY|Detect unreasonable memory use of image|Yes|-|
+
+Done!
