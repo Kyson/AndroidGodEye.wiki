@@ -112,6 +112,8 @@ buildTypes {
     }
 ```
 
+Then add the `android-godeye-config/install.config` file to your project's assets directory, which is used to describe all the module configurations that need to be installed, as in the Sample project: [install.config](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-sample/src/main/assets/android-godeye-config/install.config)
+
 > If you want to install manual, specify `android_god_eye_manual_install` to `true`
 
 ## Step3 Install IDE Plugin
