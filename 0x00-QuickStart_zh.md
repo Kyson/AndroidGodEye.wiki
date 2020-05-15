@@ -100,6 +100,8 @@ buildTypes {
     }
 ```
 
+然后在项目的assets目录中添加`android-godeye-config/install.config`文件，这个文件用于描述所有需要安装的模块配置，就像Sample项目中的：[install.config](https://github.com/Kyson/AndroidGodEye/blob/master/android-godeye-sample/src/main/assets/android-godeye-config/install.config)
+
 > 如果你想要自己手动安装，指定 `android_god_eye_manual_install` 为 `true`
 
 ## STEP3 安装IDE插件
