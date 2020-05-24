@@ -1,5 +1,7 @@
 # 快速开始-3.1.2版本-无androidx
 
+你可以参考Demo工程: [legacy-3.1.2](https://github.com/Kyson/AndroidGodEyeDemo/tree/legacy-3.1.2)
+
 ## STEP1 依赖引入
 
 在需要的Module的`build.gradle`中添加

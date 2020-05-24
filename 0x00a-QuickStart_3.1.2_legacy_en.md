@@ -1,5 +1,7 @@
 # QuickStart-Version3.1.2-No androidx
 
+You can refer to demo project: [legacy-3.1.2](https://github.com/Kyson/AndroidGodEyeDemo/tree/legacy-3.1.2)
+
 ## Step1 Dependencies
 
 ```groovy
