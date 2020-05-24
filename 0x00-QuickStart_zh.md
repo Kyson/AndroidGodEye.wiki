@@ -13,7 +13,7 @@ android {
 }
 ```
 
-- 其次你的项目需要迁移至androidx，从版本3.1.3开始AndroidGodEye迁移到了androidx，如果你的项目没有使用androidx，那么只能使用3.1.2及以下版本
+- 其次你的项目需要迁移至androidx，从版本3.1.3开始AndroidGodEye迁移到了androidx，如果你的项目没有使用androidx，那么只能使用3.1.2及以下版本，3.1.2版本的SDK使用参考[QuickStart_3.1.2_legacy_zh](0x00a-QuickStart_3.1.2_legacy_zh.md)
 
 ## STEP1 依赖引入
 
