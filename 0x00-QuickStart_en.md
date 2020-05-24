@@ -13,7 +13,7 @@ android {
 }
 ```
 
-- Secondly, because AndroidGodEye has been migrated to androidx since version 3.1.3, so your project needs to be migrated to androidx,if not in this case, use version 3.1.2 or below. Version 3.1.2 usage reference: [QuickStart_3.1.2_legacy_en](0x00a-QuickStart_3.1.2_legacy_en.md)
+- Secondly, because AndroidGodEye has been migrated to androidx since version 3.1.3, so your project needs to be migrated to androidx,if not in this case, use version 3.1.2 or below. Version 3.1.2 usage reference: [QuickStart_3.1.2_legacy_en](https://github.com/Kyson/AndroidGodEye/wiki/0x00a-QuickStart_3.1.2_legacy_en)
 
 ## Step1 Dependencies
 
@@ -130,4 +130,4 @@ Now enjoy it!
 
 Note: Connect android device and pc with USB, then open developer mode and allow debug by USB
 
-> Version below 3.4.0 need more steps [QuickStart_3.3.x](0x00-QuickStart_en_3_3_x.md)
+> Version below 3.4.0 need more steps [QuickStart_3.3.x](https://github.com/Kyson/AndroidGodEye/wiki/0x00-QuickStart_en_3_3_x)

@@ -13,7 +13,7 @@ android {
 }
 ```
 
-- 其次你的项目需要迁移至androidx，从版本3.1.3开始AndroidGodEye迁移到了androidx，如果你的项目没有使用androidx，那么只能使用3.1.2及以下版本，3.1.2版本的SDK使用参考[QuickStart_3.1.2_legacy_zh](0x00a-QuickStart_3.1.2_legacy_zh.md)
+- 其次你的项目需要迁移至androidx，从版本3.1.3开始AndroidGodEye迁移到了androidx，如果你的项目没有使用androidx，那么只能使用3.1.2及以下版本，3.1.2版本的SDK使用参考 [QuickStart_3.1.2_legacy_zh](https://github.com/Kyson/AndroidGodEye/wiki/0x00a-QuickStart_3.1.2_legacy_zh)
 
 ## STEP1 依赖引入
 
@@ -118,4 +118,4 @@ buildTypes {
 
 注：手机USB连接电脑，打开开发者选项，允许USB调试
 
-> 3.4.0版本以下需要更多步骤 [QuickStart_3.3.x](0x00-QuickStart_zh_3_3_x.md)
+> 3.4.0版本以下需要更多步骤 [QuickStart_3.3.x](https://github.com/Kyson/AndroidGodEye/wiki/0x00-QuickStart_zh_3_3_x)
