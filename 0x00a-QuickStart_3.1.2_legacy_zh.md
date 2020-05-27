@@ -56,7 +56,7 @@ function isExclude(classInfo,methodInfo){
 }
 
 function isInclude(classInfo,methodInfo){
-    return classInfo.name.startsWith('cn/hikyson/godeyedemo'))
+    return classInfo.name.startsWith('cn/hikyson/godeyedemo')
 }
 ```
 
